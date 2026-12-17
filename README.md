@@ -1,34 +1,45 @@
-<div align="center">
+<p align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Abstract energy and data network illustration">
+</p>
 
-# Rahel Abreham
+<h1 align="center">Rahel Abreham</h1>
 
-**Senior Machine Learning Engineer** · Machine Learning · Data Products · Automation
+<p align="center">
+  <strong>Data Engineer · Machine Learning · Energy Analytics</strong><br>
+  Energy Innovations at Arizona State University · M.S. student in Data Science, Analytics and Engineering
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahel-abreham-59a29a191/)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/rahel-abreham-59a29a191/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
+  </a>
+</p>
 
 ## About
 
-I build machine learning systems and data products for recommendation, user targeting, and campaign automation. My work spans real-time bidding, big data, and analytics. I’m especially interested in optimization and making data-driven workflows more effective.
+I build data pipelines and analytical tools for energy systems. At ASU Energy Innovations, I work with utility data, automated retrieval and validation, and dashboards for energy use and cost. My earlier work includes production machine learning for advertising, recommendation systems, and optimization.
 
-## Selected Work
+## What I Work On
 
-- **Inventory Recommendation for RTB** — Model-based inventory selection to support advertising targeting.
-- **Campaign Strategy Automation** — Automated workflows for campaign design and strategy, reducing manual planning.
+| ⚡ Energy Data | 🧠 Applied Machine Learning | ⚙️ Optimization |
+| --- | --- | --- |
+| Utility data pipelines, quality checks, and analytics dashboards | Recommendations, audience targeting, and experimentation | Real-time bidding, budget allocation, and campaign automation |
 
-## Focus Areas
+## Current Interests
 
-Machine learning and recommendation · User analytics and targeting · Optimization and automation · Data processing at scale
+Scalable data processing · Data mining · Statistical modeling · Energy analytics
 
 ## Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111)
 
-## Beyond Work
+---
 
-I enjoy learning about different cultures, traditions, and the ways people live.
+<p align="center">
+  <em>Building useful systems where data, machine learning, and real-world decisions meet.</em>
+</p>
