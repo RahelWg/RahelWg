@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Abstract energy and data network illustration">
-</p>
+
 
 <h1 align="center">Rahel Abreham</h1>
 
